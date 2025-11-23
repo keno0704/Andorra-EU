@@ -1,0 +1,11 @@
+{
+    "name": "andorra-prescription-system",
+    "version": "1.0.0",
+    "description": "Sistema de Cálculo de Prescripción Disciplinaria conforme a la Ley 1/2019 de Andorra",
+    "author": "Eugenio Moraga Segura & Govern d'Andorra",
+    "license": "SEE LICENSE IN LICENSE",
+    "scripts": {
+        "start:backend": "cd backend && npm start",
+        "start:frontend": "cd frontend && npm run dev"
+    }
+}
